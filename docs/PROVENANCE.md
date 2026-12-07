@@ -18,4 +18,4 @@ To reduce accidental disclosure, the full historical rebuild archives, raw nativ
 
 ## v0.1.1 update
 
-The preceding record is historical. The v0.1.1 wheel is rebuilt with updated version metadata and README; executable hashes and runtime logic are unchanged. The owner signs the new manifest, not the existing v0.1.0 release. Historical evidence remains separately retained.
+The preceding record is historical. The v0.1.1 wheel is rebuilt with updated version metadata and README; executable hashes and runtime logic are unchanged. The published v0.1.1 release provides a SHA-256 manifest but no publisher signature. Owner-controlled signing remains future work; neither published version is being replaced. Historical evidence remains separately retained.

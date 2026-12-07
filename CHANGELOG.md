@@ -3,7 +3,7 @@
 ## 0.1.1 (experimental packaging update)
 
 - Consolidated the previously accepted Linux and Windows AMD64 executables and qualification evidence.
-- Updated SDK version metadata, rebuilt the Python wheel and prepared owner-controlled release signing. No changes to protocol logic or native executables.
+- Updated SDK version metadata, rebuilt the Python wheel and prepared optional owner-controlled release signing for future use. The published v0.1.1 release is unsigned and provides SHA-256 checksums. No changes to protocol logic or native executables.
 - Preserves the published v0.1.0 tag and assets. macOS runtime and independent security audit remain outstanding.
 
 ## 0.1.0 (experimental SDK packaging candidate)

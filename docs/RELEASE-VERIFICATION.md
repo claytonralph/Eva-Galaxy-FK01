@@ -32,3 +32,7 @@ The unchanged wheel embeds its original pre-Windows README text in package metad
 ## v0.1.1 packaging update
 
 The preceding record describes the historical v0.1.0 candidate, not a new native run. v0.1.1 changes package version metadata, documentation and wheel packaging only. All eight native binary hashes and Go source files remain identical. Python runtime source is unchanged except `__version__`. The new wheel is not byte-identical to the accepted v0.1.0 wheel. Fresh local Python regression and installation checks are recorded in the publication kit. Windows v0.1.1 wheel installation was not rerun.
+
+## Publication status (7 December 2026)
+
+GitHub confirms v0.1.1 is published, with all three SDK packages and the SHA-256 manifest uploaded. The tag points to `04bb6cddec2997de07b8ba2b878cfab23bbb9026`. The release is unsigned; publisher signing remains future work. Remote Go module resolution and independent security review remain outstanding. This documentation correction does not change the tagged source or published assets.

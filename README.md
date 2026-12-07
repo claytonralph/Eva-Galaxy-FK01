@@ -16,11 +16,11 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 | Python adapter | `python/`, installable wheel in release assets; not an independent cryptographic engine |
 | Master SDK | Go library, Python adapter, verified Linux AMD64 and Windows AMD64 native executables, qualification summary and source provenance hashes |
 
-Download assets from [GitHub Releases](https://github.com/claytonralph/Eva-Galaxy-FK01/releases) once the maintainer has published v0.1.1. Verify the signed asset manifest using [release authenticity instructions](docs/RELEASE-AUTHENTICITY.md).
+Download assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
 
 ## Go quick start
 
-The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. Remote module resolution remains pending the published tag. No claim is made that the toolchain is installed on your machine.
+The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. The v0.1.1 tag is published; remote module resolution has not been independently retested. No claim is made that the toolchain is installed on your machine.
 
 ```sh
 git clone https://github.com/claytonralph/Eva-Galaxy-FK01.git
@@ -31,7 +31,7 @@ go vet ./...
 go build ./fk1 ./evagalaxy
 ```
 
-Once the v0.1.1 tag is published and qualified, the intended consumer installation command is:
+The consumer installation command for the published v0.1.1 tag is (remote module resolution has not been independently retested):
 
 ```sh
 go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.1
