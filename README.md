@@ -1,6 +1,8 @@
 # EVA-GALAXY FK-1 | Developer SDK
 
-**Version 0.1.1 · Experimental research software · VTM Labs**
+**Master SDK and Go library v0.1.1 · Python adapter on PyPI v0.1.2 · Experimental research software · VTM Labs**
+
+[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/)
 
 EVA-GALAXY FK-1 (Flying Key) is an experimental authenticated communications research framework. Its v0.3 application profile uses TLS 1.3, X25519MLKEM768, dual-KEM key renewal and signed epoch confirmation. The optional APEX profile selects experimental ML-DSA opening authentication. FK-1 is not a replacement for TLS and is not certified for production use.
 
@@ -13,7 +15,7 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 | Package | Contents |
 | --- | --- |
 | Go library | `fk1/`, `evagalaxy/`, command sources, internal packages and tests |
-| Python adapter | `python/`, installable wheel in release assets; not an independent cryptographic engine |
+| Python adapter | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); v0.1.1 source in `python/` and wheel in GitHub release assets; not an independent cryptographic engine |
 | Master SDK | Go library, Python adapter, verified Linux AMD64 and Windows AMD64 native executables, qualification summary and source provenance hashes |
 
 Download assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
@@ -48,17 +50,19 @@ The `evagalaxy` package is the higher-level transport; `fk1` exposes the researc
 
 ## Python quick start
 
-Requires Python 3.12 or newer. In a terminal, create an isolated environment and install the wheel downloaded from the release:
+Requires Python 3.12 or newer. The Python adapter is available on [PyPI](https://pypi.org/project/eva-fk1/). In a terminal, create an isolated environment and install the published v0.1.2 package:
 
 ```sh
 python -m venv .venv
 # Linux: source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install --no-deps --no-index eva_fk1-0.1.1-py3-none-any.whl
+python -m pip install eva-fk1==0.1.2
 python -c "import eva_fk1; print(eva_fk1.__version__)"
 ```
 
-The wheel contains Python code only. It does not contain a native engine. Extract the Master SDK and select `native/linux-amd64/` on Linux AMD64 or `native/windows-amd64/` on Windows AMD64. Preserve executable permissions on Linux. Native files are original hash-pinned builds, **not** rebuilt outputs of the migrated Go namespace. Do not bypass executable hash verification. Both platforms passed native runtime acceptance. macOS Intel and Apple Silicon cross-compile only; no macOS native binaries or runtime support are included.
+The expected version is `0.1.2`. The maintainer verified a fresh public PyPI download, Windows installation and import. The GitHub v0.1.1 wheel remains available for offline installation; the Python source in this repository is still v0.1.1. PyPI v0.1.2 is a packaging and metadata update, not a new native engine release.
+
+The wheel contains Python code only. It does not contain a native engine. Download and extract the [Master SDK v0.1.1](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and select `native/linux-amd64/` on Linux AMD64 or `native/windows-amd64/` on Windows AMD64. Preserve executable permissions on Linux. Native files are original hash-pinned builds, **not** rebuilt outputs of the migrated Go namespace. Do not bypass executable hash verification. Both platforms passed native runtime acceptance. macOS Intel and Apple Silicon cross-compile only; no macOS native binaries or runtime support are included.
 
 ```python
 from pathlib import Path
