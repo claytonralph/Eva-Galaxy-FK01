@@ -1,6 +1,6 @@
 # EVA-GALAXY FK-1 | Developer SDK
 
-**Master SDK and Go library v0.1.1 · Python adapter on PyPI v0.1.2 · Experimental research software · VTM Labs**
+**Master SDK v0.1.1 · Go library v0.1.2 · Python adapter on PyPI v0.1.2 · Experimental research software · VTM Labs**
 
 [![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/) [![Go Reference: FK-1](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/fk1.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) [![Go Reference: transport](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
 
@@ -14,19 +14,19 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 
 | Package | Contents |
 | --- | --- |
-| Go library | `fk1/`, `evagalaxy/`, command sources, internal packages and tests |
+| Go library | [v0.1.2 source-only maintenance release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.2); `fk1/`, `evagalaxy/`, command sources, internal packages and tests |
 | Python adapter | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); v0.1.2 source in `python/` and v0.1.1 wheel in GitHub release assets; not an independent cryptographic engine |
 | Master SDK | Go library, Python adapter, verified Linux AMD64 and Windows AMD64 native executables, qualification summary and source provenance hashes |
 
-Download assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
+Download the Master SDK and offline package assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
 
 ## Go quick start
 
-[FK-1 core Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [EVA-GALAXY transport Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
+[FK-1 core Go reference v0.1.2](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2/fk1) · [EVA-GALAXY transport Go reference v0.1.2](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2/evagalaxy)
 
-Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Corrections on main clarify the selectable core KDF suites, nested SHA-256 transport schedule, ML-DSA-65 support and explicit LOCK-S profiles. The indexed v0.1.1 documentation will retain its historical comments until a new Go version is released. Consult the current SDK security and application-contract documentation before selecting a profile.
+The [Go v0.1.2 maintenance release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.2) is published and corrects historical API comments without changing executable Go logic. Both packages were previously indexed at v0.1.1; indexing of v0.1.2 and installation through the public module proxy remain independently unverified. Consult the current SDK security and application-contract documentation before selecting a profile.
 
-The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. The v0.1.1 tag is published; remote module resolution has not been independently retested. No claim is made that the toolchain is installed on your machine.
+The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. The v0.1.2 tag is published; see the [maintenance qualification record](docs/GO-MAINTENANCE-v0.1.2.md). Remote module resolution has not been independently retested. No claim is made that the toolchain is installed on your machine.
 
 ```sh
 git clone https://github.com/claytonralph/Eva-Galaxy-FK01.git
@@ -37,10 +37,10 @@ go vet ./...
 go build ./fk1 ./evagalaxy
 ```
 
-The consumer installation command for the published v0.1.1 tag is (remote module resolution has not been independently retested):
+The consumer installation command for the published v0.1.2 tag is (remote module resolution has not been independently retested):
 
 ```sh
-go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.1
+go get github.com/claytonralph/Eva-Galaxy-FK01@v0.1.2
 ```
 
 Use the local import smoke test before integrating:
