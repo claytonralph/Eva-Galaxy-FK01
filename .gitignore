@@ -1,0 +1,19 @@
+# Local development outputs and sensitive material
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.exe
+*.test
+*.prof
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+identity/
+identities/
+secret.txt
+.DS_Store

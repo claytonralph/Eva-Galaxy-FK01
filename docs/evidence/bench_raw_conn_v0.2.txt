@@ -1,0 +1,21 @@
+goos: linux
+goarch: amd64
+pkg: github.com/umbra-novus-labs/eva-galaxy/evagalaxy
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkConnRekeyLatency-2          	    1497	   1774934 ns/op
+BenchmarkConnRekeyLatency-2          	    1509	   1519424 ns/op
+BenchmarkConnRekeyLatency-2          	    1408	   1591582 ns/op
+BenchmarkConnRekeyLatency-2          	    1664	   1510723 ns/op
+BenchmarkConnRekeyLatency-2          	    1587	   1384323 ns/op
+BenchmarkConnConfirmedThroughput/1KiB-2         	  313533	      6740 ns/op	 151.93 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  299724	      7300 ns/op	 140.27 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  334832	      7344 ns/op	 139.43 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  318966	      7885 ns/op	 129.86 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  306658	      7214 ns/op	 141.95 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   41868	     57060 ns/op	 287.14 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   36382	     68376 ns/op	 239.62 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   38535	     57581 ns/op	 284.54 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   43633	     52690 ns/op	 310.95 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   42780	     53306 ns/op	 307.36 MB/s
+PASS
+ok  	github.com/umbra-novus-labs/eva-galaxy/evagalaxy	46.851s

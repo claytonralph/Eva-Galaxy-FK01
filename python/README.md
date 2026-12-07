@@ -1,0 +1,5 @@
+# EVA-FK1 Python adapter 0.1.0 (experimental)
+
+Requires Python 3.12+. Install the release wheel in an isolated environment with `python -m pip install --no-deps --no-index eva_fk1-0.1.0-py3-none-any.whl`. The wheel is a Python wrapper only. It needs separately verified native executables; the Master SDK contains the original Linux AMD64 binaries. Windows/macOS qualification is outstanding. Do not disable executable hash checks.
+
+`from eva_fk1 import Session, Chat, Contacts, verified_engine, bridge_path, create_secret_file` exposes the existing interfaces. Select the native directory explicitly for Session and Chat. Import and controller construction do not initiate network activity. The adapter retains its existing native identity checks, explicit endpoint selection and confirmation rules. API stability is not promised. Use disposable identities and synthetic research data only. See the repository's developer API and v0.3 security documentation. The secret helper import was corrected for this SDK candidate; no cryptographic logic was changed. No PyPI publication is claimed.

@@ -1,0 +1,64 @@
+goos: linux
+goarch: amd64
+pkg: github.com/umbra-novus-labs/eva-galaxy/fk1
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkTurnUnsigned-2      	    2166	    534063 ns/op
+BenchmarkTurnUnsigned-2      	    2322	    575775 ns/op
+BenchmarkTurnUnsigned-2      	    2392	    605996 ns/op
+BenchmarkTurnUnsigned-2      	    2005	    518965 ns/op
+BenchmarkTurnUnsigned-2      	    1804	    591469 ns/op
+BenchmarkTurnSigned-2        	    1669	    757623 ns/op
+BenchmarkTurnSigned-2        	    1399	    742882 ns/op
+BenchmarkTurnSigned-2        	    1879	    710057 ns/op
+BenchmarkTurnSigned-2        	    1633	    742771 ns/op
+BenchmarkTurnSigned-2        	    1588	    757524 ns/op
+BenchmarkSealOpen1KiB-2      	   93397	     12964 ns/op	  78.99 MB/s
+BenchmarkSealOpen1KiB-2      	  112060	     12226 ns/op	  83.75 MB/s
+BenchmarkSealOpen1KiB-2      	  119108	     12472 ns/op	  82.10 MB/s
+BenchmarkSealOpen1KiB-2      	   88660	     13794 ns/op	  74.24 MB/s
+BenchmarkSealOpen1KiB-2      	  114223	     12514 ns/op	  81.83 MB/s
+BenchmarkSealOpen16KiB-2     	    8372	    139256 ns/op	 117.65 MB/s
+BenchmarkSealOpen16KiB-2     	    9998	    121678 ns/op	 134.65 MB/s
+BenchmarkSealOpen16KiB-2     	    9626	    126553 ns/op	 129.46 MB/s
+BenchmarkSealOpen16KiB-2     	    9895	    125887 ns/op	 130.15 MB/s
+BenchmarkSealOpen16KiB-2     	   10000	    120167 ns/op	 136.34 MB/s
+BenchmarkTurnV02Signed-2     	     978	   1026182 ns/op
+BenchmarkTurnV02Signed-2     	    1171	   1204927 ns/op
+BenchmarkTurnV02Signed-2     	     963	   1075222 ns/op
+BenchmarkTurnV02Signed-2     	    1176	   1187257 ns/op
+BenchmarkTurnV02Signed-2     	    1111	   1136783 ns/op
+BenchmarkTurnV02Unsigned-2   	    1551	    791028 ns/op
+BenchmarkTurnV02Unsigned-2   	    1726	    935063 ns/op
+BenchmarkTurnV02Unsigned-2   	    1354	    805711 ns/op
+BenchmarkTurnV02Unsigned-2   	    1240	    906139 ns/op
+BenchmarkTurnV02Unsigned-2   	    1356	    818045 ns/op
+PASS
+ok  	github.com/umbra-novus-labs/eva-galaxy/fk1	47.645s
+goos: linux
+goarch: amd64
+pkg: github.com/umbra-novus-labs/eva-galaxy/evagalaxy
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+BenchmarkConnRekeyLatency-2          	--- FAIL: BenchmarkConnRekeyLatency-2
+    bench_rekey_test.go:46: evagalaxy: peer closed the connection
+BenchmarkConnRekeyLatency-2          	--- FAIL: BenchmarkConnRekeyLatency-2
+    bench_rekey_test.go:46: evagalaxy: peer closed the connection
+BenchmarkConnRekeyLatency-2          	--- FAIL: BenchmarkConnRekeyLatency-2
+    bench_rekey_test.go:46: evagalaxy: peer closed the connection
+BenchmarkConnRekeyLatency-2          	--- FAIL: BenchmarkConnRekeyLatency-2
+    bench_rekey_test.go:46: evagalaxy: peer closed the connection
+BenchmarkConnRekeyLatency-2          	--- FAIL: BenchmarkConnRekeyLatency-2
+    bench_rekey_test.go:46: evagalaxy: peer closed the connection
+BenchmarkConnConfirmedThroughput/1KiB-2         	  272234	      7810 ns/op	 131.12 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  271948	      7848 ns/op	 130.48 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  355360	      7362 ns/op	 139.10 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  237258	      8607 ns/op	 118.98 MB/s
+BenchmarkConnConfirmedThroughput/1KiB-2         	  329988	      7014 ns/op	 145.98 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   34470	     63419 ns/op	 258.35 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   35725	     65154 ns/op	 251.47 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   37921	     55158 ns/op	 297.04 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   35643	     60431 ns/op	 271.12 MB/s
+BenchmarkConnConfirmedThroughput/16KiB-2        	   41077	     59265 ns/op	 276.45 MB/s
+FAIL
+exit status 1
+FAIL	github.com/umbra-novus-labs/eva-galaxy/evagalaxy	34.163s
+FAIL

@@ -1,0 +1,10 @@
+benchmark,v0.1_median_ns,v0.1_MBps,v0.1_runs,v0.2_median_ns,v0.2_MBps,v0.2_runs,v0.2_over_v0.1
+BenchmarkConnConfirmedThroughput/16KiB,72456.0,226.12,5,57060.0,287.14,5,0.788
+BenchmarkConnConfirmedThroughput/1KiB,8062.0,127.02,5,7300.0,140.27,5,0.905
+BenchmarkConnRekeyLatency,1274634.0,,5,1519424.0,,5,1.192
+BenchmarkSealOpen16KiB,127674.0,128.33,5,125887.0,130.15,5,0.986
+BenchmarkSealOpen1KiB,12975.0,78.92,5,12514.0,81.83,5,0.964
+BenchmarkTurnSigned,883701.0,,5,742882.0,,5,0.841
+BenchmarkTurnUnsigned,639151.0,,5,575775.0,,5,0.901
+BenchmarkTurnV02Signed,,,0,1136783.0,,5,
+BenchmarkTurnV02Unsigned,,,0,818045.0,,5,

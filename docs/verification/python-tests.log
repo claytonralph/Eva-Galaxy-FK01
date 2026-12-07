@@ -1,0 +1,28 @@
+test_contact_file_change (test_contacts.ContactTest.test_contact_file_change) ... ok
+test_explicit_roundtrip (test_contacts.ContactTest.test_explicit_roundtrip) ... ok
+test_malformed_book (test_contacts.ContactTest.test_malformed_book) ... ok
+test_private_refusal (test_contacts.ContactTest.test_private_refusal) ... ok
+test_native_paths (test_sdk.SDKTests.test_native_paths) ... ok
+test_public_helper_uses_packaged_module (test_secret_helper.SecretHelperTests.test_public_helper_uses_packaged_module) ... ok
+test_existing_local_policy (test_transfer.ManagedOverlayPolicyTests.test_existing_local_policy) ... ok
+test_explicit_overlay_consent (test_transfer.ManagedOverlayPolicyTests.test_explicit_overlay_consent) ... ok
+test_no_public_or_invalid_endpoints (test_transfer.ManagedOverlayPolicyTests.test_no_public_or_invalid_endpoints) ... ok
+test_ack_sequence (test_transfer.NativeEventGuardTests.test_ack_sequence) ... ok
+test_epoch_and_id_validation (test_transfer.NativeEventGuardTests.test_epoch_and_id_validation) ... ok
+test_no_data_before_ready (test_transfer.NativeEventGuardTests.test_no_data_before_ready) ... ok
+test_ordered_bidirectional_events (test_transfer.NativeEventGuardTests.test_ordered_bidirectional_events) ... ok
+test_received_sequence (test_transfer.NativeEventGuardTests.test_received_sequence) ... ok
+test_repeated_ready_and_listen (test_transfer.NativeEventGuardTests.test_repeated_ready_and_listen) ... ok
+test_attachment_event_queue_budget (test_transfer.TransferTests.test_attachment_event_queue_budget) ... ok
+test_boundaries_and_no_overwrite (test_transfer.TransferTests.test_boundaries_and_no_overwrite) ... ok
+test_incomplete (test_transfer.TransferTests.test_incomplete) ... ok
+test_limit (test_transfer.TransferTests.test_limit) ... ok
+test_native_diagnostics_no_raw_text (test_transfer.TransferTests.test_native_diagnostics_no_raw_text) ... ok
+test_offset_and_duplicate_rejected (test_transfer.TransferTests.test_offset_and_duplicate_rejected) ... ok
+test_roundtrip_and_ack_counts (test_transfer.TransferTests.test_roundtrip_and_ack_counts) ... ok
+test_wrong_digest (test_transfer.TransferTests.test_wrong_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.138s
+
+OK

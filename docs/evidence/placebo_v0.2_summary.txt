@@ -1,0 +1,19 @@
+honest                     placebo n=200 evidence=0 ambiguous=0 clean=200
+drop-record                placebo n=200 evidence=0 ambiguous=200 clean=0
+duplicate-record           placebo n=200 evidence=0 ambiguous=200 clean=0
+reorder-record             placebo n=200 evidence=0 ambiguous=138 clean=62
+bit-flip                   placebo n=200 evidence=0 ambiguous=200 clean=0
+lost-TURN-RESP             placebo n=200 evidence=0 ambiguous=200 clean=0
+lost-TURN-FIN              placebo n=200 evidence=0 ambiguous=200 clean=0
+lost-LOCK_R                placebo n=200 evidence=0 ambiguous=200 clean=0
+stall-past-LockTimeout     placebo n=200 evidence=0 ambiguous=200 clean=0
+mitm-modify                attack  n=200 evidence=200 ambiguous=0 clean=0
+mitm-drop-reencrypt        attack  n=200 evidence=200 ambiguous=0 clean=0
+mitm-inject                attack  n=200 evidence=200 ambiguous=0 clean=0
+mitm-modify+block-LOCK_R   attack  n=200 evidence=200 ambiguous=0 clean=0
+naive-inject               attack  n=200 evidence=0 ambiguous=200 clean=0
+hijack-signed              attack  n=200 evidence=200 ambiguous=0 clean=0
+hijack-unsigned            attack  n=200 evidence=0 ambiguous=0 clean=200
+pooled benign-fault trials=1600; 95% upper bound on false-alarm rate if 0 alarms: 0.0019
+--- PASS: TestPlacebo (2.69s)
+PASS

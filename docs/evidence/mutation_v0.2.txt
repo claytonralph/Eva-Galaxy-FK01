@@ -1,0 +1,33 @@
+M1 lock ignores epoch transcript: KILLED by TestSuitesMeetSameObjectives TestConfirmedEpochsSemantics TestInjectionDetectedAtNextLock TestTruncationDetectedAtLock TestH1TwoSidedDetection TestH1DroppedLockRBecomesTimeout TestH5DeliverySemantics TestH4KDFSuites TestPlacebo TestV02TwoSidedDetection 
+M2 turn signatures not verified: KILLED by TestActiveTurnHijack TestOldSignedTurnNotReplayable TestH3CompositeCombiner TestPlacebo TestV02ForgedFinRejected 
+M3 KEM secrets not in key schedule: KILLED by TestHybridBindsBothSharedSecrets TestPostCompromiseSecurityPassive 
+M4 chain not advanced one-way: KILLED by TestForwardSecrecy 
+M5 sending before peer lock: KILLED by TestInFlightDataAcrossCutover 
+M6 lock tags not checked: KILLED by TestSuitesMeetSameObjectives TestConfirmedEpochsSemantics TestInjectionDetectedAtNextLock TestTruncationDetectedAtLock TestH1TwoSidedDetection TestH1DroppedLockRBecomesTimeout TestH5DeliverySemantics TestH4KDFSuites TestPlacebo TestV02TwoSidedDetection 
+M7 old root key not used as salt: KILLED by TestKEMBreakAloneInsufficient 
+M8 signature not bound to epoch: KILLED by TestOldSignedTurnNotReplayable TestVectors 
+M9 X25519 half dropped: KILLED by TestHybridBindsBothSharedSecrets 
+M10 exposure bound not enforced on receive: KILLED by TestTurnSuppressionBounded 
+M11 epochs over-confirmed: KILLED by TestConfirmedEpochsSemantics TestH5DeliverySemantics 
+M12 responder lock withheld on mismatch (one-sided): KILLED by TestH1TwoSidedDetection TestV02TwoSidedDetection 
+M13 lock timeout not enforced: KILLED by TestH1DroppedLockRBecomesTimeout TestH2InterruptedTurn 
+M14 epoch age not enforced: KILLED by TestH2ElapsedTimeBound 
+M15 composite accepts either component: KILLED by TestH3CompositeCombiner 
+M16 epoch clock not reset on confirmation: KILLED by TestH2ElapsedTimeBound 
+M17 delivery mislabelled with later epoch: KILLED by TestH5DeliverySemantics 
+M18 tamper abort misclassified: KILLED by TestH1TwoSidedDetection TestPlacebo 
+M19 KDF suite selection ignored: KILLED by TestH4KDFSuites TestVectors 
+M20 v2 schedule: KEM secrets dropped from ikm: KILLED by TestHybridBindsBothSharedSecrets TestH4PCSUnderV2Schedule 
+M21 v2 schedule: ctx dropped from Expand labels: KILLED by TestH4PCSUnderV2Schedule TestVectors 
+M22 v2 schedule: X25519 half dropped: KILLED by TestHybridBindsBothSharedSecrets 
+M23 LC-6 not enforced: KILLED by TestLC6Enforced 
+M24 nested: KEM secrets skipped: KILLED by TestV02StolenInFlightTurn TestV02NestedScheduleSensitivity TestVectors 
+M25 nested: X25519 step skipped: KILLED by TestV02NestedScheduleSensitivity TestVectors 
+M26 nested: old root key not chained in: KILLED by TestV02NestedScheduleSensitivity TestVectors 
+M27 dual: initiator encapsulation dropped (both sides): KILLED by TestV02StolenInFlightTurn 
+M28 length checks before verify removed: KILLED by TestV02EncodingInjective 
+M29 signed turn message not length-prefixed: KILLED by TestV02EncodingInjective TestVectors 
+M30 peer turn-rate limit ignored: KILLED by TestV02TurnRateLimit 
+M31 dual responder sends before TURN-FIN: KILLED by TestV02ResponderBlocksUntilFin 
+M32 TURN-FIN signature not verified: KILLED by TestV02ForgedFinRejected 
+M33 ctx not bound to dual-KEM public values: KILLED by TestH4PCSUnderV2Schedule TestVectors 
