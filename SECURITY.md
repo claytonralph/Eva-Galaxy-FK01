@@ -2,7 +2,7 @@
 
 ## Supported scope
 
-SDK v0.1.0 is experimental, intended for research with synthetic data and disposable identities. There is no production security support or independent certification. The original research limitations and negative findings remain binding. Review [the v0.3 security boundary](docs/SECURITY-v03.md), [application contract](docs/SPEC-v03.md) and [historical v0.2 policy](docs/historical/SECURITY.md) for their respective protocol lines.
+SDK v0.1.1 is experimental, intended for research with synthetic data and disposable identities. There is no production security support or independent certification. The original research limitations and negative findings remain binding. Review [the v0.3 security boundary](docs/SECURITY-v03.md), [application contract](docs/SPEC-v03.md) and [historical v0.2 policy](docs/historical/SECURITY.md) for their respective protocol lines.
 
 ## Private reporting
 

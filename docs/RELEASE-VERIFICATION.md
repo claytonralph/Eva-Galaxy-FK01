@@ -1,20 +1,34 @@
-# Release verification | 7 December 2026
+# ABSOLUTE SDK IV | Release qualification record
 
-## Current packaging pass
+7 December 2026 | SDK v0.1.0 experimental release candidate
 
-- Input archives CRC checked; 160 master manifest entries, 112 Go manifest entries and four native binary manifest entries verified. The standalone Go archive matched every corresponding master Go file; the original standalone wheel was byte-identical to the embedded wheel.
-- Original source-review archive: 152 manifest entries verified.
-- Migrated the Go import namespace to `github.com/claytonralph/Eva-Galaxy-FK01` and set the inherited compiler target to Go 1.27.3. No cryptographic logic was intentionally modified.
-- All 101 Go files parsed successfully using the available Go 1.23.2 `gofmt` parser. This does not type-check or compile them.
-- Fresh Go test attempt blocked: `go.mod requires go >= 1.27.3 (running go 1.23.2; GOTOOLCHAIN=local)`. Native compilation, `go vet`, external import execution, signer-enabled tests and remote module resolution after tagging remain outstanding for the migrated module.
-- Python wheel rebuilt without network dependencies, installed in a clean Python 3.13.5 virtual environment, and passed 23/23 tests on Linux, including the corrected public secret-file helper and original native hash checks. Native code was not rebuilt or executed in an end-to-end communications run. Windows and macOS not qualified.
-- Original four Linux AMD64 executables and their original SHA-256 pins preserved unchanged. They are historical qualified builds of the original namespace, not builds of the migrated source. Never bypass hash verification to use newly rebuilt executables.
-- No remote repository modification or package registry publication occurred.
+## Evidence and scope
 
-## Historical evidence (not a fresh result)
+Consolidated from ABSOLUTE SDK I (Linux) and ABSOLUTE SDK III (Windows), not a new native execution run. Linux test JSON and Windows test logs were counted again; exit codes, manifest bindings and release executable hashes were checked against the supplied archives. The Windows result is a maintainer-supplied native run, not an independently witnessed machine execution.
 
-Original SDK reported 188 passing Go test/subtest/fuzz-seed entries, six skipped signer-dependent tests, 22 Python adapter tests, four reproduced native executables and successful local external import, vet and module verification. Its full signer-enabled run was interrupted; two targeted signer-dependent tests passed. Original logs and manifests are retained in the Master SDK under `evidence/`. See [original SDK report](historical/MASTER-SDK-README.md).
+| Qualification | Linux AMD64 | Windows AMD64 |
+| --- | --- | --- |
+| Passing Go test/subtest/fuzz-seed entries | 196 | 192 |
+| Failed or skipped test entries | 0 | 0 |
+| Go test packages passed | 7 | 7 |
+| Mandatory native signer | Enabled | Enabled |
+| Python unit tests | 23/23 | 23/23 |
+| Session profiles (LOCK-S, LOCK-S-APEX) | 2/2 | 2/2 |
+| Chat profiles (bidirectional text and 153,000-byte file) | 2/2 | 2/2 |
+| Original native executable SHA-256 reproducibility | 4/4 | 4/4 |
 
-## Release gates still open
+Linux used Go 1.27.3 and Python 3.13.5. Windows used Go 1.27.3 cross-compiled test executables and Python 3.14.3 on native AMD64 Windows. The platform-specific Go test counts are not required to be identical. Both runtime suites exercised disposable identities on loopback only. The first Windows run failed because four ECHO fixtures were absent; the corrected kit passed all ten acceptance stages. No test was disabled to achieve the pass.
 
-Use the required compiler to rerun Go tests, vet, library compilation, external import and signer-enabled acceptance. Verify compiler provenance, third-party redistribution requirements, private vulnerability reporting and signed release/asset integrity before public distribution. Review the historical evidence and source archive for suitability for public disclosure. No production security certification or formal proof is asserted. The SDK is an experimental publication candidate.
+The shipped wheel is byte-identical to the tested wheel. Its RECORD hashes, engine hash pins, source files and separate bridge manifests were verified. The Go and Python source code is unchanged in this consolidation. The original pinned native builds are distinct from builds of the relocated Go module.
+
+macOS AMD64 and ARM64 Go cross-compilation previously passed, but native runtime testing, platform-specific binary pins and packaging remain open. No macOS support is claimed. No internet-scale, independent security audit or production security certification is claimed. The research limitations and open proof obligations remain binding. The owner reports private vulnerability reporting is enabled; this setting has not been independently rechecked. The tag and remote module resolution are not yet verified.
+
+## Remaining publication decisions
+
+Owner approval of redistribution and public disclosure is required. Native binaries include Apache 2.0 and Go licence/patent notices. An inventory is provided, not legal certification. Full historical source archives and raw logs are withheld from the public Master SDK by default; exact provenance hashes are included. The owner retains original sources and rebuild drivers. Confirm the provenance release policy before publishing. Release assets are not code-signed; SHA-256 manifests detect changes against trusted digests, not publisher identity. No remote modification or GitHub computation was performed.
+
+The unchanged wheel embeds its original pre-Windows README text in package metadata. That historical text still describes Windows qualification as outstanding; the current platform status is recorded here and in the consolidated qualification record. The wheel was deliberately not rebuilt so its accepted SHA-256 remains identical.
+
+## v0.1.1 packaging update
+
+The preceding record describes the historical v0.1.0 candidate, not a new native run. v0.1.1 changes package version metadata, documentation and wheel packaging only. All eight native binary hashes and Go source files remain identical. Python runtime source is unchanged except `__version__`. The new wheel is not byte-identical to the accepted v0.1.0 wheel. Fresh local Python regression and installation checks are recorded in the publication kit. Windows v0.1.1 wheel installation was not rerun.
