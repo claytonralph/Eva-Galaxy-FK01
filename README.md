@@ -2,7 +2,7 @@
 
 **Master SDK and Go library v0.1.1 · Python adapter on PyPI v0.1.2 · Experimental research software · VTM Labs**
 
-[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/)
+[![PyPI version](https://img.shields.io/pypi/v/eva-fk1)](https://pypi.org/project/eva-fk1/) [![Go Reference: FK-1](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/fk1.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) [![Go Reference: transport](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
 
 EVA-GALAXY FK-1 (Flying Key) is an experimental authenticated communications research framework. Its v0.3 application profile uses TLS 1.3, X25519MLKEM768, dual-KEM key renewal and signed epoch confirmation. The optional APEX profile selects experimental ML-DSA opening authentication. FK-1 is not a replacement for TLS and is not certified for production use.
 
@@ -21,6 +21,10 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 Download assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
 
 ## Go quick start
+
+[FK-1 core Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [EVA-GALAXY transport Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
+
+Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Consult the current SDK security and application-contract documentation before selecting a profile.
 
 The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. The v0.1.1 tag is published; remote module resolution has not been independently retested. No claim is made that the toolchain is installed on your machine.
 
