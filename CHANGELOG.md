@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased Go documentation and Python v0.1.2 source synchronisation
+
+- Corrected historical Go package comments to distinguish selectable core KDF suites from the transport's nested SHA-256 schedule, real ML-DSA-65 support on Go 1.27 and explicit LOCK-S profiles. No Go executable statements, protocol constants or defaults changed.
+- Synchronised Python packaging and source metadata with the published v0.1.2 source bundle. The existing Go and Master SDK v0.1.1 tags and assets remain unchanged. PyPI v0.1.2 requires the verified native SDK executables separately.
+- Maintainer verified strict Twine checks, PyPI upload and fresh Windows installation and import. Independent security auditing remains outstanding.
+
 ## 0.1.1 (experimental packaging update)
 
 - Consolidated the previously accepted Linux and Windows AMD64 executables and qualification evidence.

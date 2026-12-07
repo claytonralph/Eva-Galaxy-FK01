@@ -1,15 +1,18 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Umbra Novus Labs
 
-// Package evagalaxy is the Eva-Galaxy v0.2 secure channel: FK-1 continuous
-// rekeying running inside a hybrid post-quantum TLS 1.3 connection.
+// Package evagalaxy implements the EVA-GALAXY research transport: FK-1
+// continuous rekeying inside a hybrid post-quantum TLS 1.3 connection.
+// It retains the historical v0.2 profile and supports explicit v0.3 LOCK-S
+// and LOCK-S-APEX profiles. Select the intended profile explicitly.
 //
 // Layering:
 //
 //	application  <- Recv returns only CONFIRMED data (commit-on-confirm)
 //	FK-1         <- signed hybrid turns, ML-KEM-768 from BOTH sides + X25519,
 //	                two-sided lock, lifecycle timers, nested FK1-v3 key schedule;
-//	                optional ML-DSA-65+Ed25519 composite turn signatures (Go 1.27)
+//	                optional ML-DSA-65+Ed25519 composite turn signatures (Go 1.27);
+//	                LOCK-S requires identity-signed epoch confirmation
 //	TLS 1.3      <- X25519MLKEM768 only, mutual auth by pinned identity keys;
 //	                FK-1 epoch 0 is derived from the TLS exporter
 //	TCP
@@ -36,7 +39,8 @@ import (
 	"github.com/claytonralph/Eva-Galaxy-FK01/internal/echoframe"
 )
 
-// Version of this prototype.
+// Version identifies the historical v0.2 prototype, not the SDK release
+// version or the explicitly negotiated v0.3 LOCK-S profile.
 const Version = "0.2.0"
 
 // TLS exporter labels that bind FK-1 epoch 0 to the TLS session.

@@ -9,11 +9,12 @@
 // primitives:
 //
 //   - ML-KEM-768 (FIPS 203) + X25519, combined as a hybrid KEM, for "turns"
-//   - HKDF and HMAC over SHA3-256 for the key schedule and "locks"
+//   - HKDF and HMAC with selectable SHA3-256 or SHA-256 suites; the
+//     evagalaxy transport selects the nested SHA-256 (FK1-v3) suite
 //   - AES-256-GCM for record protection
-//   - a pluggable signature scheme for signed turns (ML-DSA-65 intended;
-//     the prototype ships an Ed25519 stand-in because Go 1.24's standard
-//     library has no ML-DSA)
+//   - pluggable identity signatures for signed turns; the core provides
+//     Ed25519 and a composite combiner, and the evagalaxy transport supports
+//     ML-DSA-65 with Ed25519 using Go 1.27
 //
 // The Flying Key metaphor maps onto three mechanisms:
 //
@@ -30,6 +31,8 @@
 // runs in signed mode. v0.2 adds length-prefixed encodings (wire version 2),
 // the nested FK1-v3 key schedule, the optional dual-KEM turn (TURN-FIN) and a
 // peer turn-rate limit; the Eva-Galaxy transport enables all of them.
+// The v0.3 LOCK-S profile additionally uses explicit identity-signed epoch
+// confirmation callbacks; the historical v0.2 profile remains distinct.
 //
 // RESEARCH CODE. Not reviewed, not constant-time audited, no guaranteed
 // zeroisation (Go cannot guarantee it). Do not use to protect real data.
@@ -145,7 +148,8 @@ type Delivery struct {
 
 // TranscriptHash selects the collision-resistant hash used for the per-epoch
 // record transcript (the LOCK input). Both options target 128-bit collision
-// resistance; the key schedule and lock MAC are SHA3-based in both suites.
+// resistance. The key schedule and lock MAC use the independently selected
+// KDFSuite hash (SHA3-256 or SHA-256).
 type TranscriptHash uint8
 
 const (

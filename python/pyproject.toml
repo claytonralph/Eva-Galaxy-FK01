@@ -1,15 +1,37 @@
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "eva-fk1"
-version = "0.1.1"
-description = "Experimental FK-1 native-engine Python adapter"
+version = "0.1.2"
+description = "Experimental Flying Key (FK-1) native-engine Python adapter for EVA-GALAXY"
+readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-readme = "README.md"
+authors = [{name = "Dr. Ralph Clayton"}]
+maintainers = [{name = "VTM Labs"}]
+keywords = ["eva-galaxy", "flying-key", "cryptography", "post-quantum", "sdk"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security :: Cryptography",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/claytonralph/Eva-Galaxy-FK01"
+Repository = "https://github.com/claytonralph/Eva-Galaxy-FK01"
+Documentation = "https://github.com/claytonralph/Eva-Galaxy-FK01/blob/main/docs/DEVELOPER-API.md"
+"Native SDK downloads" = "https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1"
+"Security policy" = "https://github.com/claytonralph/Eva-Galaxy-FK01/blob/main/SECURITY.md"
+"Desktop application" = "https://github.com/claytonralph/Eva-Galaxy"
 
 [tool.setuptools.packages.find]
 where = ["src"]

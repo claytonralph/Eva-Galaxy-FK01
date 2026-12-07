@@ -15,7 +15,7 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 | Package | Contents |
 | --- | --- |
 | Go library | `fk1/`, `evagalaxy/`, command sources, internal packages and tests |
-| Python adapter | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); v0.1.1 source in `python/` and wheel in GitHub release assets; not an independent cryptographic engine |
+| Python adapter | [PyPI v0.1.2](https://pypi.org/project/eva-fk1/0.1.2/); v0.1.2 source in `python/` and v0.1.1 wheel in GitHub release assets; not an independent cryptographic engine |
 | Master SDK | Go library, Python adapter, verified Linux AMD64 and Windows AMD64 native executables, qualification summary and source provenance hashes |
 
 Download assets from the [published v0.1.1 release](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1). This release is unsigned. Check the SHA-256 asset manifest using the [release integrity instructions](docs/RELEASE-AUTHENTICITY.md); checksums alone do not authenticate the publisher.
@@ -24,7 +24,7 @@ Download assets from the [published v0.1.1 release](https://github.com/claytonra
 
 [FK-1 core Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [EVA-GALAXY transport Go reference](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/evagalaxy)
 
-Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Consult the current SDK security and application-contract documentation before selecting a profile.
+Both packages are indexed on pkg.go.dev at v0.1.1. The Go documentation is generated from the tagged source; historical package comments may describe older research profiles. Corrections on main clarify the selectable core KDF suites, nested SHA-256 transport schedule, ML-DSA-65 support and explicit LOCK-S profiles. The indexed v0.1.1 documentation will retain its historical comments until a new Go version is released. Consult the current SDK security and application-contract documentation before selecting a profile.
 
 The supported compiler target inherited from the source SDK is Go 1.27.3. The migrated module builds and passes mandatory signer-enabled tests with that compiler. The v0.1.1 tag is published; remote module resolution has not been independently retested. No claim is made that the toolchain is installed on your machine.
 
@@ -64,7 +64,7 @@ python -m pip install eva-fk1==0.1.2
 python -c "import eva_fk1; print(eva_fk1.__version__)"
 ```
 
-The expected version is `0.1.2`. The maintainer verified a fresh public PyPI download, Windows installation and import. The GitHub v0.1.1 wheel remains available for offline installation; the Python source in this repository is still v0.1.1. PyPI v0.1.2 is a packaging and metadata update, not a new native engine release.
+The expected version is `0.1.2`. The maintainer verified a fresh public PyPI download, Windows installation and import. The GitHub v0.1.1 wheel remains available for offline installation; the Python source on main is synchronised with the v0.1.2 publication source bundle. The v0.1.1 tag remains unchanged. PyPI v0.1.2 is a packaging and metadata update, not a new native engine release.
 
 The wheel contains Python code only. It does not contain a native engine. Download and extract the [Master SDK v0.1.1](https://github.com/claytonralph/Eva-Galaxy-FK01/releases/tag/v0.1.1) and select `native/linux-amd64/` on Linux AMD64 or `native/windows-amd64/` on Windows AMD64. Preserve executable permissions on Linux. Native files are original hash-pinned builds, **not** rebuilt outputs of the migrated Go namespace. Do not bypass executable hash verification. Both platforms passed native runtime acceptance. macOS Intel and Apple Silicon cross-compile only; no macOS native binaries or runtime support are included.
 

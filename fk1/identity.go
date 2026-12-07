@@ -5,13 +5,10 @@ package fk1
 
 import "crypto/ed25519"
 
-// Ed25519Identity is a STAND-IN for the intended ML-DSA-65 (FIPS 204)
-// identity signature. Go 1.24's standard library has no ML-DSA, and this
-// prototype uses only the standard library. Production FK-1 requires
-// ML-DSA-65, or a hybrid Ed25519+ML-DSA-65 signature to match Chimera's
-// hybrid policy. Swap it in behind the Signer/Verifier interfaces; the
-// protocol logic does not change, only the signature size (~3.3 KB per turn
-// message instead of 64 bytes).
+// Ed25519Identity implements the classical Ed25519 identity signature for
+// the core Signer interface. Ed25519 alone is not post-quantum secure.
+// The evagalaxy transport implements ML-DSA-65 through Go 1.27 and supports
+// composite ML-DSA-65 and Ed25519 signatures for its applicable profiles.
 type Ed25519Identity struct{ priv ed25519.PrivateKey }
 
 // NewEd25519Identity generates a long-term identity key pair.

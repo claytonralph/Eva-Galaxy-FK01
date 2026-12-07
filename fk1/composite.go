@@ -13,9 +13,9 @@ import (
 // domain-separated message representative M' = prefix || len(label) || label ||
 // SHA-512(msg), and verification requires BOTH. It is NOT an RFC 10073
 // implementation (different prefix, no OIDs, no ML-DSA context handling);
-// it exists to test FK-1's combiner logic. In this environment both
-// components are Ed25519 stand-ins because Go 1.27 (crypto/mldsa) was not
-// available; the intended pairing is ML-DSA-65 + Ed25519.
+// it implements FK-1's generic combiner logic. Component algorithms are
+// supplied by callers. The evagalaxy transport supports ML-DSA-65 and
+// Ed25519 with Go 1.27; some historical tests use Ed25519 stand-ins.
 type CompositeSigner struct {
 	Label string
 	A, B  Signer
