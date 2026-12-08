@@ -10,6 +10,35 @@ This repository is the developer distribution, separate from the [EVA-GALAXY des
 
 > **Research only:** use disposable identities and synthetic data. Independent professional security review and checked proofs remain outstanding. See [SECURITY.md](SECURITY.md).
 
+## Original Architecture, Invention and Authorship
+
+Flying Key (FK-1) is an original experimental post-quantum cryptographic architecture invented, designed and developed by **Dr. Ralph Clayton, VTM Labs**.
+
+FK-1 introduces a proposed protocol-level composition of continuous directional key evolution, recurring hybrid key renewal and authenticated application agreement through its three architectural pillars:
+
+- **TRAJECTORY:** Continuous directional cryptographic key evolution.
+- **TURN:** Recurring hybrid key renewal through post-quantum and classical cryptographic contributions.
+- **LOCK-S:** Authenticated transcript agreement and application acceptance.
+
+The original FK-1 architecture is documented in the technical white paper published on 4 December 2026.
+
+**EVA-GALAXY is the first known publicly documented software implementation of the Flying Key (FK-1) architecture**, publicly released on 5 December 2026. Its implementation is supported by publicly available source code, scientific publications, a native Go library and a Python SDK.
+
+FK-1 builds upon established cryptographic primitives while introducing its own architectural composition and application-acceptance mechanism.
+
+The originality of the specific FK-1 design is attributed to its creator, Dr. Ralph Clayton. Its scientific novelty relative to all prior research, mathematical security properties and production suitability remain subject to independent review.
+
+### Scientific Publications and Software
+
+- [Technical White Paper](https://zenodo.org/records/24844622)
+- [Consolidated Scientific Research](https://zenodo.org/records/24853925)
+- [EVA-GALAXY Official Implementation](https://github.com/claytonralph/Eva-Galaxy)
+- [FK-1 Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01)
+- [Python SDK on PyPI](https://pypi.org/project/eva-fk1/)
+- [Go Cryptographic Library](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1)
+
+**Original architecture and invention: Dr. Ralph Clayton, VTM Labs.**
+
 ## Choose your package
 
 | Package | Contents |
