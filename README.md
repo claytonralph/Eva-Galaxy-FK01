@@ -125,6 +125,24 @@ On Windows, set `native` to the absolute path of `native/windows-amd64/` instead
 
 See [verification record](docs/RELEASE-VERIFICATION.md) for the qualification summary. Migrated-source qualification recorded 196 passing Go test entries on Linux and 192 on Windows with mandatory signer execution and no skipped test entries. Both platforms passed 23 Python unit tests and both local communication profiles. Eight original native binaries were separately reproduced byte-for-byte. Raw historical evidence is maintained separately by the owner. No new security guarantee, protocol version or production release is asserted.
 
+## Support VTM Labs
+
+If you believe in open-source software and equal access to technology for everyone, consider donating to VTM Labs.
+
+Your donation will go directly towards cutting-edge research and the acquisition of laboratory hardware, helping us develop, test and improve open-source technology for the benefit of everyone.
+
+### Cryptocurrency donations
+
+| Cryptocurrency | Donation address |
+| --- | --- |
+| Zcash (ZEC) | `t1g4FKjmc4jxvVKZVRYesgHjzryFJx7SwPE` |
+| Bitcoin (BTC) | `bc1qtwyqjs53ea3hfhnwer49zag5w6wnqezf3rljxp` |
+| Litecoin (LTC) | `ltc1qhsjqh3lt6uvg6h7upx959rkml070yk7ul99f9m` |
+
+Please use the corresponding native cryptocurrency network and verify the address before sending. Donations are entirely voluntary.
+
+[Visit VTM Labs](https://vtmlabs.top/)
+
 ## Research and licensing
 
 Source software is distributed under [Apache License 2.0](LICENSE). Original [NOTICE](NOTICE) attribution is retained. The SDK publication is by VTM Labs; this does not change original copyright ownership or separately licensed research materials. The historical native build provenance remains separate from the migrated module. See [third-party and provenance notes](docs/PROVENANCE.md).
